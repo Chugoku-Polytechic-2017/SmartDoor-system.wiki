@@ -1,1 +1,1 @@
-Armadillo用のGPIOの制御モジュール。
+# Armadillo用のGPIOの制御モジュール
